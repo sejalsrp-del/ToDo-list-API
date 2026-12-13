@@ -1,0 +1,48 @@
+### Base URL
+@baseUrl = http://localhost:5001/api/tasks
+
+### 1. Create Task
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "title": "Complete Web Design Assignment",
+  "description": "Complete the project documentation",
+  "isCompleted": false,
+  "dueDate": "2026-12-25"
+}
+
+### 2. Get All Tasks
+GET {{baseUrl}}
+
+### 3. Get Completed Tasks
+GET {{baseUrl}}?completed=true
+
+### 4. Get Incomplete Tasks
+GET {{baseUrl}}?completed=false
+
+### 5. Get Single Task
+### Replace TASK_ID with an actual MongoDB task ID
+GET {{baseUrl}}/TASK_ID
+
+### 6. Update Task (PUT)
+PUT {{baseUrl}}/TASK_ID
+Content-Type: application/json
+
+{
+  "title": "Updated Task Title",
+  "description": "Updated task description",
+  "isCompleted": false,
+  "dueDate": "2026-12-30"
+}
+
+### 7. Update Task Status (PATCH)
+PATCH {{baseUrl}}/TASK_ID
+Content-Type: application/json
+
+{
+  "isCompleted": true
+}
+
+### 8. Delete Task
+DELETE {{baseUrl}}/TASK_ID
