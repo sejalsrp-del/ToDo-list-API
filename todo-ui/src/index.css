@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f3ff;
+    color: #25213b;
+    min-height: 100vh;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    padding: 18px;
+    text-align: center;
+}
+
+/* Main container */
+#root > div {
+    max-width: 760px;
+    margin: 10px auto;
+    padding: 24px 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 22px rgba(70, 50, 120, 0.08);
+}
+
+/* Headings */
+h1 {
+    font-size: 27px;
+    color: #35216b;
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-size: 19px;
+    color: #49328a;
+    margin: 17px 0 10px;
+}
+
+h3 {
+    font-size: 16px;
+    color: #35216b;
+    margin-bottom: 6px;
+}
+
+p {
+    color: #77718b;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+/* Forms */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ded8ef;
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: inherit;
+    color: #29233e;
+    background: #fcfbff;
+    outline: none;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #7952d6;
+    box-shadow: 0 0 0 2px rgba(121, 82, 214, 0.12);
+}
+
+textarea {
+    min-height: 65px;
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+    background: #7048c8;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5633a6;
+}
+
+/* Logout */
+#root > div > button {
+    background: #eee9fa;
+    color: #593b9d;
+    margin-bottom: 8px;
+}
+
+/* Task cards */
+#root > div > div:has(h3) {
+    background: #faf9ff;
+    border: 1px solid #e8e1f7;
+    border-radius: 10px;
+    padding: 13px 16px;
+    margin-top: 10px;
+    text-align: left;
+}
+
+#root > div > div:has(h3) p {
+    margin-bottom: 5px;
+}
+
+#root > div > div:has(h3) label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #51486a;
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+#root > div > div:has(h3) input[type="checkbox"] {
+    width: auto;
+    accent-color: #7048c8;
+}
+
+#root > div > div:has(h3) button {
+    margin: 5px 7px 0 0;
+}
+
+#root > div > div:has(h3) button:last-child {
+    background: #e85b70;
+}
+
+/* Links */
+a,
+#root span {
+    color: #7048c8;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a:hover,
+#root span:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    #root {
+        padding: 8px;
+    }
+
+    #root > div {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
